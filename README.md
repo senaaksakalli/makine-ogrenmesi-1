@@ -1,0 +1,1 @@
+# makine-renmesi-1.ders
